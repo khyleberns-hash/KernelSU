@@ -57,7 +57,7 @@ rm common/android/abi_gki_protected_exports_*
 ```
 :::
 
-## Build kernel with KernelSU
+## Build kernel with Loghan
 
 If you can successfully build the kernel, adding support for KernelSU will be relatively easy. In the root of kernel source directory, run any of the options listed below:
 
@@ -71,7 +71,7 @@ curl -LSs "https://raw.githubusercontent.com/tiann/KernelSU/main/kernel/setup.sh
 curl -LSs "https://raw.githubusercontent.com/tiann/KernelSU/main/kernel/setup.sh" | bash -s main
 ```
 
-```sh[Select tag (such as v0.5.2)]
+```sh[Select tag (such as v0. 0.1)]
 curl -LSs "https://raw.githubusercontent.com/tiann/KernelSU/main/kernel/setup.sh" | bash -s v0.5.2
 ```
 
